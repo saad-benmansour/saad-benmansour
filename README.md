@@ -2,7 +2,7 @@
 
 Ingénieur industriel spécialisé en IA.
 
-- 📦 **Mon domaine** : supply chain et approvisionnement
+- 📦 **Mon domaine** : supply chain, production et maintenance
 - 📊 **En ce moment** : je me forme à la data et à l'IA
 - 🎯 **Mon objectif** : créer des outils utiles à l'industrie
 
